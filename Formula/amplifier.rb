@@ -1,8 +1,8 @@
 class Amplifier < Formula
   desc "AI-powered modular development assistant"
   homepage "https://github.com/microsoft/amplifier"
-  url "https://github.com/microsoft/amplifier/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "PLACEHOLDER_SHA256"
+  url "https://github.com/justinpreston/amplifier/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "678c308cd7e634b4b71136847149567b685abf7347284d2543da4d0097cc3c0f"
   license "MIT"
 
   head "https://github.com/microsoft/amplifier.git", branch: "main"
